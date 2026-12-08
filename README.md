@@ -1,2 +1,5 @@
 # cryptographyFinalProj
-18263-141 Cryptography 26/27-S1 Final Project Lab Group 12
+Class: 18263-141 Cryptography 
+Section: 141
+Lab Group: 12
+Final Project: Digital Diary
